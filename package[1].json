@@ -1,0 +1,1 @@
+{"name":"campus-monopoly","version":"5.1.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"qrcode":"1.5.4"}}
